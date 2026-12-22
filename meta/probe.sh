@@ -188,7 +188,12 @@ setTimeout(function(){
   chk('008 postscript follows the closing section', !!cl8 && !!psv
       && !!(cl8.compareDocumentPosition(psv) & Node.DOCUMENT_POSITION_FOLLOWING));
   chk('008 postscript dated', !!psv && psv.nextElementSibling.textContent===('$lang'==='de'?'20. November 2026':'Added 20 November 2026'));
-  chk('008 kicker names the postscript', /postscript 20 nov 2026/.test(a8.querySelector('.kicker').textContent));
+  chk('008 kicker names both postscripts', /postscripts 20 nov and 22 dec 2026/.test(a8.querySelector('.kicker').textContent));
+  // The second one (2026-12-22): the data came back. Dated, below the first, once per language.
+  var pt8=[].slice.call(a8.querySelectorAll('.body [data-lang="$lang"] p')).map(function(p){return p.textContent;});
+  var d1=pt8.indexOf('$lang'==='de'?'20. November 2026':'Added 20 November 2026'), d2=pt8.indexOf('$lang'==='de'?'22. Dezember 2026':'Added 22 December 2026');
+  chk('008 second postscript dated, below the first, once', d1>0 && d2>d1 && pt8.lastIndexOf(pt8[d2])===d2);
+  chk('008 second postscript says what came back', d2>0 && ('$lang'==='de'?/nur Betriebsdaten/:/engineering data/).test(pt8[d2+2]||'') && pt8.length===d2+3);
   // ---- note 009: the mouse-to-elephant curve ----
   var a9=document.getElementById('note-009-art');
   if ('$lang'==='de') a9.querySelector('[data-set-lang="de"]').click();

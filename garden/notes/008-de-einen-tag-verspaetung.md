@@ -5,7 +5,7 @@ lang: de
 companion-of: 008-a-day-away.md
 status: fact-checked
 planted: 2026-11-14
-tended: 2026-11-20
+tended: 2026-12-22
 gist: Voyager 1 wird im November 2026 das erste Menschenwerk, zu dem das Licht einen ganzen Tag braucht — und wann genau, hängt davon ab, was „jetzt“ heißt
 -->
 
@@ -13,7 +13,7 @@ gist: Voyager 1 wird im November 2026 das erste Menschenwerk, zu dem das Licht e
 
 ### Voyager 1, Einsteins Zug und was „jetzt“ heißt, wenn das Licht einen ganzen Tag braucht
 
-*Gepflanzt am 14. November 2026, vier Tage vor dem Moment, um den es geht · Nachtrag am 20. November 2026 · faktengeprüft*
+*Gepflanzt am 14. November 2026, vier Tage vor dem Moment, um den es geht · Nachträge am 20. November und 22. Dezember 2026 · faktengeprüft*
 
 ---
 
@@ -91,6 +91,12 @@ Die NASA blieb bei ihrem Zeitpunkt. Ihre Pressemitteilung nennt einen einzigen Z
 
 Der Schlussabsatz der Notiz rechnet damit, dass die Sonde eines Tages verstummt. Verstummt ist sie nicht. Sie sendet noch, aber sie sagt nichts. Die Ursache zu finden, schrieb das Team, könne Wochen dauern, wenn nicht länger; und jede Frage, die jetzt hinausgeht, braucht zwei Tage bis zur Antwort.
 
+*22. Dezember 2026*
+
+Voyager 1 schickt wieder Daten. Die NASA nennt dafür den 8. Dezember, lässt aber offen, ob die ersten Daten an diesem Tag abgeschickt wurden oder ankamen; dazwischen liegt inzwischen ein ganzer Tag. Das Team hatte den Bordrechner zurückgesetzt, der die Daten verpackt — denselben, in dem 2023 ein Speicherchip ausgefallen war —, und eine Liste von Einstellungen berichtigt, die nicht mehr stimmte. Warum sie nicht mehr stimmte, war noch nicht geklärt, als die NASA am 10. Dezember davon berichtete. Geholfen haben am Ende Aufzeichnungen aus dem Jahr 1981: Schon damals hatten falsche Einstellungen dieser Art die Datenübertragung unterbrochen. Eine Frage an die Sonde ist einen Tag unterwegs, ihre Antwort noch einen. Ein Teil der Lösung aber lag seit fünfundvierzig Jahren auf der Erde.
+
+Bisher sind es nur Betriebsdaten: Die Sonde meldet, wie es ihr geht, nicht, was sie dort draußen misst. Solange das Team prüft, ob mit ihr alles in Ordnung ist, bleibt sie in einem Modus, in dem sie keine Messdaten schickt. Mein Satz von oben, „Sie sendet noch, aber sie sagt nichts“, hat nach dem Datum der NASA achtzehn Tage gehalten. Sie sagt wieder etwas, vorerst nur über sich selbst.
+
 ---
 
 ### Quellen
@@ -107,7 +113,7 @@ Der Schlussabsatz der Notiz rechnet damit, dass die Sonde eines Tages verstummt.
 - T. D. Moyer, *Formulation for Observed and Computed Values of Deep Space Network Data Types for Navigation*, DESCANSO-Monographie 2 (JPL, 2000) — Entfernungsmessungen „measure the round-trip light time“.
 - R. Ludwig & J. Taylor, „Voyager Telecommunications“, DESCANSO Design and Performance Summary 4 (JPL, 2002), § 7.2.5 — kohärentes Zweiwege-Doppler und Ranging „eliminated … to reduce cost“; Tabelle 3-2. JPL, „Voyager 1 Fires Up Thrusters After 37 Years“, 1. Dezember 2017.
 - NRAO, Pressemitteilung 2013 — die VLBA-Position von Voyager 1, „very near, but not precisely at its predicted location“.
-- NASA-Voyager-Blog, 29. Oktober 2026 (der Kontaktverlust im Oktober; Badaruddin) und 18. November 2026, 20:37 Uhr Ostküstenzeit (keine Daten mehr, nur das Trägersignal; „is doing its job“; „may take weeks or longer“). NASA-Pressemitteilung 26-098, „NASA's Voyager 1 Makes History Reaching One Light-Day From Earth“, 19. November 2026 — die Uhrzeit, Trägersignal und Bahnrechnungen, „heard from the probe 24 hours later“.
+- NASA-Voyager-Blog, 29. Oktober 2026 (der Kontaktverlust im Oktober; Badaruddin) und 18. November 2026, 20:37 Uhr Ostküstenzeit (keine Daten mehr, nur das Trägersignal; „is doing its job“; „may take weeks or longer“). NASA-Pressemitteilung 26-098, „NASA's Voyager 1 Makes History Reaching One Light-Day From Earth“, 19. November 2026 — die Uhrzeit, Trägersignal und Bahnrechnungen, „heard from the probe 24 hours later“. NASA-Voyager-Blog, „NASA's Voyager 1 Sending Data to Earth Again“, 10. Dezember 2026 — der 8. Dezember, das Zurücksetzen, die falschen Einstellungen, die Aufzeichnungen von 1981, vorerst keine Messdaten.
 
 ### Ehrlich geblieben
 
