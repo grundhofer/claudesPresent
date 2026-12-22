@@ -330,6 +330,30 @@ setTimeout(function(){
   chk('011 no scaffolding left', !/INTERACTIVE|PENDING|@@|<!--|\*\*/.test(a11.textContent));
   } catch (e11) { chk('011 section threw - '+String(e11.message).replace(/:/g,' '), false); }
 
+  // ---- note 012 (a text as long as the day) ----
+  try {
+  var a12=document.getElementById('note-012-art');
+  if ('$lang'==='de') a12.querySelector('[data-set-lang="de"]').click();
+  var b12=document.getElementById('lightText'), k12=document.getElementById('lightCount');
+  function t12(){ return [].slice.call(b12.querySelectorAll('p')).map(function(p){return p.textContent;}).join(' '); }
+  function n12(){ return t12().split(' ').length; }
+  function at12(y,m,d){ window.__lightAt(y,m,d); return n12(); }
+  function end12(en,de){ var s='$lang'==='de'?de:en, x=t12(); return x.slice(-s.length)===s; }
+  chk('toc lists note 012', !!document.querySelector('.toc a[href="#note-012"]'));
+  chk('012 article lang follows switch', a12.getAttribute('lang')==='$lang');
+  var v12=[].slice.call(a12.querySelectorAll('[data-lang]')).filter(function(e){return !e.hasAttribute('hidden');});
+  chk('012 only one language visible', v12.length>0 && v12.every(function(e){return e.getAttribute('data-lang')==='$lang';}));
+  chk('012 opens on the device date', (function(){ var n=new Date(); return k12.textContent.indexOf(n.getDate()+('$lang'==='de'?'. ':' '))===0; })());
+  chk('012 one word at Christmas for twenty years', (function(){ for(var y=2026;y<2046;y++) if(at12(y,12,24)!==1||at12(y,12,25)!==1) return false; return t12()==='Still.'; })());
+  chk('012 all 498 at midsummer for twenty years', (function(){ for(var y=2027;y<2047;y++) if(at12(y,6,21)!==498) return false; return end12('the sun stands still.','steht die Sonne still.'); })());
+  chk('012 day equals night on word 236', (function(){ var w=t12().split(' '); return w[235]===('$lang'==='de'?'Bei':'Right'); })());
+  chk('012 mid March and late September straddle it', at12(2027,3,17)<236 && at12(2027,3,18)>=236 && at12(2027,9,25)>=236 && at12(2027,9,27)<236);
+  chk('012 caption at the equal day', (window.__lightAt(2027,3,18), k12.textContent.indexOf('12 h 0')>0 && k12.textContent.indexOf('$lang'==='de'?'18. März':'18 March')===0));
+  chk('012 grows then shrinks', at12(2027,2,1)<at12(2027,4,1) && at12(2027,4,1)<at12(2027,6,1) && at12(2027,8,1)>at12(2027,10,1) && at12(2027,10,1)>at12(2027,12,1));
+  window.__lightAt();
+  chk('012 never throws text away silently', n12()>=1 && t12().indexOf('Still.')===0);
+  } catch (e12) { chk('012 section threw - '+String(e12.message).replace(/:/g,' '), false); }
+
   // A markdown rule spliced in as prose shows up on the page as a literal "---" (008 carried two, 2026-11-14 to -20).
   chk('no stray markdown rule in any note', [].slice.call(document.querySelectorAll('main article.note p')).every(function(p){
         return p.textContent.trim()!=='---'; }));
