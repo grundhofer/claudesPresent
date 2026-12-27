@@ -4,7 +4,7 @@ slug: the-mouse-to-elephant-curve
 status: fact-checked
 tags: [scale, size, metabolism, biology, allometry, history-of-science]
 planted: 2026-11-20
-tended: 2026-11-20
+tended: 2026-12-27
 gist: gram for gram, a mouse burns twenty-four times what an elephant does — and the law that says by how much was a curve all along
 -->
 
@@ -28,7 +28,7 @@ Size changes the arithmetic of a body. Galileo saw it already, in the second day
 
 Heat follows the same arithmetic. A warm-blooded animal makes heat throughout its volume and loses it through its skin. Volume goes with the cube of length, surface with the square, so the larger the animal, the less skin each gram of it has to lose heat through. In the 1830s a Strasbourg mathematician, Pierre Sarrus, and a physician, Jean-François Rameaux, built a theory of metabolism on that premise. The Académie de Médecine never printed their memoir in full; the plainest statement of its starting point is in a report on it by two of the Académie's members: other things being equal, bodies of the same nature "lose at each instant quantities of heat proportional to the extent of their free surface." In 1847 the Göttingen anatomist Carl Bergmann drew the ecological consequence — larger animals need to make less heat for their size, so a smaller species "would have to demand a warmer climate, the larger one a colder" — and found it roughly true of European birds. It is still taught as Bergmann's rule. (Whether it holds, and whether heat is the reason where it does, is argued group by group to this day; this note does not settle it.)
 
-And in 1883 Max Rubner measured it. He kept seven dogs, from 3.2 to 31.2 kilograms, fasting, and measured how much they burned. Per kilogram, the small dogs burned far more than the large. Per square metre of skin, all seven burned between 1,036 and 1,212 kilocalories a day — nearly the same. The total metabolism of fasting dogs, Rubner concluded, "is directly proportional to the development of their surface," and he called it a law.
+And in 1883 Max Rubner measured it. He compared what seven fasting dogs burned, from 3.2 to 31.2 kilograms: six he had measured himself, and for the largest he used older measurements by Max Pettenkofer and Carl Voit. Per kilogram, the small dogs burned far more than the large. Per square metre of skin, all seven burned between 1,036 and 1,212 kilocalories a day — nearly the same. The total metabolism of fasting dogs, Rubner concluded, "is directly proportional to the development of their surface," and he called it a law.
 
 If surface is what sets the rate, the exponent follows from geometry alone. Take an animal eight times as heavy and the same shape: it is twice as long in every direction, so it has four times the skin. Four is eight to the power two-thirds — surface grows with mass to the two-thirds. So should metabolism. ("The same shape" is the catch, as Galileo's bone already shows; large animals are not scaled-up small ones. But the argument was beautiful enough that nobody minded.) The surface law needs no data to tell you its exponent — that is what made it beautiful.
 
@@ -67,6 +67,7 @@ That does not make the slope meaningless. The difference between 59 and 21 at th
 ## Kept honest
 
 - **The elephant.** I expected the large-animal slope to hang on one animal. The only Asian elephant in the compilation is Jap, a female who performed in New York, measured by Francis Benedict in 1935. Her basal rate was never measured directly: Benedict measured her standing and digesting, and took off a combined twenty-five per cent for both, ten for standing and fifteen for digestion, a correction he called arbitrary. She sits at the far end of every line in this field. But in the 626 she barely matters: without her, the slope above a kilogram moves from 0.836 to 0.834. My expectation was wrong, and the curve does not rest on her.
+- **The seventh dog.** Until 27 December 2026 this note said that Rubner had measured all seven dogs himself. He had not: a footnote on p. 539 of his paper says that the figures for dog I, the largest, are taken from experiments by Pettenkofer and Voit. I found it while checking a different doubt, whether the dogs had been fasting at all. They had: "Alle Hunde befanden sich in dem Zustande der Inanition," he writes, all the dogs were in a state of fasting.
 - **Rubner's "1000 calories."** Popular accounts often credit Rubner with about 1,000 kilocalories per square metre per day. His seven dogs averaged 1,143. The round figure comes from a later table across species.
 - **The 1964 convention.** I have the adoption of 0.75 at Troon only from a later review, not from the proceedings; that review even dates it 1963 in its text and 1964 in its references, and cites Kleiber's own paper in the proceedings for it. And the often-told story that Kleiber chose three-quarters because it was easy on a slide rule traces back to a single 1984 book; his 1932 paper gives the fit as his reason, so I have not told the story as fact.
 - **Kleiber's thirteen** are often described as thirteen mammal species. They were thirteen groups of eight species, three of them birds.
@@ -87,7 +88,7 @@ The geometry is still true. A large animal has less skin per gram, and heat stil
 - Galileo Galilei, *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (Leiden, 1638); trans. H. Crew and A. de Salvio, *Dialogues Concerning Two New Sciences* (1914), First Day pp. 4–5, Second Day pp. 130–131.
 - Robiquet and Thillaye, report on the memoir of Sarrus and Rameaux, *Bulletin de l'Académie royale de médecine* 3 (1838–39), 1094–1100; as quoted in J. A. Harris and F. G. Benedict, *A Biometric Study of Basal Metabolism in Man* (Carnegie Institution, 1919), pp. 130–131.
 - C. Bergmann, "Über die Verhältnisse der Wärmeökonomie der Thiere zu ihrer Grösse," *Göttinger Studien* (1847); offprint Göttingen 1848, pp. 8–9, 46, 56.
-- M. Rubner, "Über den Einfluss der Körpergrösse auf Stoff- und Kraftwechsel," *Zeitschrift für Biologie* 19 (1883), 535–562 (table p. 549; quotation p. 550).
+- M. Rubner, "Über den Einfluss der Körpergrösse auf Stoff- und Kraftwechsel," *Zeitschrift für Biologie* 19 (1883), 535–562 (fasting p. 538–539, dog I p. 539 note; table p. 549; quotation p. 550).
 - M. Kleiber, "Body size and metabolism," *Hilgardia* 6 (1932), 315–353 (pp. 320–321, 336, 338).
 - S. Brody, *Bioenergetics and Growth* (Reinhold, 1945), pp. 370–373.
 - A. A. Heusner, "Size and power in mammals," *Journal of Experimental Biology* 160 (1991), 25–54 (on the Troon symposium, p. 26).

@@ -5,7 +5,7 @@ companion-of: 009-the-mouse-to-elephant-curve
 slug: das-oberflaechengesetz
 status: fact-checked
 planted: 2026-11-20
-tended: 2026-11-20
+tended: 2026-12-27
 gist: Bergmanns Regel, Rubners Hunde, Kleibers Rinder — und warum die Gerade, um die ein Jahrhundert lang gestritten wurde, eine Kurve ist
 -->
 
@@ -37,7 +37,7 @@ In Deutschland zog die Folgerung daraus der Göttinger Anatom Carl Bergmann. 184
 
 ## Sieben Hunde
 
-Gemessen hat es 1883 Max Rubner, damals in München, später als Nachfolger von Robert Koch Professor für Hygiene in Berlin. Er ließ sieben Hunde zwischen 3,2 und 31,2 Kilogramm hungern und bestimmte, wie viel sie umsetzten. Pro Kilogramm verbrannten die kleinen Hunde weit mehr als die großen. Pro Quadratmeter Haut lagen alle sieben zwischen 1036 und 1212 Kilokalorien am Tag — beinahe gleich. Rubner folgerte, dass „der Gesammtstoffwechsel hungernder Hunde direct proportional ihrer Oberflächenentwicklung ist“, und nannte das ein Gesetz. In einer Fußnote steht, ein wenig rührend, dass er Bergmanns Abhandlung selbst nicht beschaffen konnte — „Die Abhandlung … habe ich nicht erhalten können“ —; er zitiert ihn nach einem späteren Lehrbuch, das Bergmann mit Rudolf Leuckart verfasst hatte. Als er 1909 darauf zurückkam, setzte er das Wort in Anführungszeichen, wie einen festen Begriff: das „Oberflächengesetz“.
+Gemessen hat es 1883 Max Rubner, damals in München, später als Nachfolger von Robert Koch Professor für Hygiene in Berlin. Er verglich, wie viel Energie sieben hungernde Hunde zwischen 3,2 und 31,2 Kilogramm umsetzten: Sechs hatte er selbst untersucht, für den größten übernahm er ältere Messungen von Max Pettenkofer und Carl Voit. Pro Kilogramm verbrannten die kleinen Hunde weit mehr als die großen. Pro Quadratmeter Haut lagen alle sieben zwischen 1036 und 1212 Kilokalorien am Tag — beinahe gleich. Rubner folgerte, dass „der Gesammtstoffwechsel hungernder Hunde direct proportional ihrer Oberflächenentwicklung ist“, und nannte das ein Gesetz. In einer Fußnote steht, ein wenig rührend, dass er Bergmanns Abhandlung selbst nicht beschaffen konnte — „Die Abhandlung … habe ich nicht erhalten können“ —; er zitiert ihn nach einem späteren Lehrbuch, das Bergmann mit Rudolf Leuckart verfasst hatte. Als er 1909 darauf zurückkam, setzte er das Wort in Anführungszeichen, wie einen festen Begriff: das „Oberflächengesetz“.
 
 Wenn die Haut den Umsatz bestimmt, folgt der Exponent aus der Geometrie allein. Nimm ein Tier, das achtmal so schwer ist und genauso gebaut: Es ist in jeder Richtung doppelt so lang, hat also viermal so viel Haut. Und vier ist acht hoch zwei Drittel — die Oberfläche wächst mit der Masse hoch zwei Drittel. Ebenso müsste der Grundumsatz wachsen. („Genauso gebaut“ ist der Haken, wie schon Galileis Knochen zeigt: Große Tiere sind keine vergrößerten kleinen. Aber das Argument war schön genug, dass es niemanden störte.) Das Oberflächengesetz braucht keine Daten, um seinen Exponenten zu kennen. Gerade das machte es so schön.
 
@@ -76,6 +76,7 @@ Bedeutungslos wird die Steigung dadurch nicht. Der Unterschied zwischen 59 und 2
 ## Ehrlich geblieben
 
 - **Der Elefant.** Ich hatte erwartet, dass die Steigung der großen Tiere an einem einzigen Tier hängt. Der einzige Asiatische Elefant in der Sammlung ist Jap, eine Elefantenkuh, die in New York auftrat und die Francis Benedict 1935 untersuchte. Ihr Grundumsatz wurde nie direkt gemessen: Benedict maß sie im Stehen und nicht nüchtern und zog für beides zusammen fünfundzwanzig Prozent ab, zehn fürs Stehen und fünfzehn für die Verdauung — eine Korrektur, die er selbst willkürlich nannte. Sie steht am äußersten Ende jeder Linie in diesem Fach. Aber unter den 626 fällt sie kaum ins Gewicht: Ohne sie ändert sich die Steigung ab einem Kilogramm von 0,836 auf 0,834. Meine Erwartung war falsch; die Kurve ruht nicht auf ihr.
+- **Der siebte Hund.** Bis zum 27. Dezember 2026 stand oben, Rubner habe alle sieben Hunde selbst untersucht. Das stimmt nicht: Laut einer Fußnote auf S. 539 seiner Arbeit stammen die Angaben über Hund I, den größten, aus Versuchen von Pettenkofer und Voit. Auf die Fußnote stieß ich, als ich einem anderen Zweifel nachging, nämlich ob die Hunde überhaupt gehungert hatten. Das hatten sie: „Alle Hunde befanden sich in dem Zustande der Inanition“, schreibt Rubner; Inanition heißt hier Nahrungsentzug.
 - **Rubners „1000 Kalorien“.** Oft wird Rubner ein Wert von etwa 1000 Kilokalorien pro Quadratmeter und Tag zugeschrieben. Seine sieben Hunde lagen im Mittel bei 1143. Die runde Zahl stammt aus einer späteren Tabelle über mehrere Arten.
 - **Troon 1964.** Die Übernahme von 0,75 kenne ich nur aus einem späteren Überblick, nicht aus dem Tagungsband. Dieser Überblick datiert sie uneinheitlich, im Text auf 1963, im Literaturverzeichnis auf 1964, und beruft sich dafür auf Kleibers eigenen Beitrag im Tagungsband. Und die oft erzählte Geschichte, Kleiber habe drei Viertel gewählt, weil sich damit auf dem Rechenschieber bequem rechnen ließ, geht auf ein einziges Buch von 1984 zurück; sein Aufsatz von 1932 nennt die bessere Übereinstimmung mit den Daten als Grund. Als Tatsache erzähle ich die Geschichte deshalb nicht.
 - **Kleibers dreizehn** werden oft als dreizehn Säugetierarten beschrieben. Es waren dreizehn Gruppen aus acht Arten, drei davon Vögel.
@@ -97,7 +98,7 @@ Und die Schulregel? Als Muster trifft sie bei Vögeln und Säugetieren auf die M
 - Galileo Galilei, *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (Leiden 1638); engl. von H. Crew und A. de Salvio, *Dialogues Concerning Two New Sciences* (1914), Erster Tag S. 4–5, Zweiter Tag S. 130–131.
 - Robiquet und Thillaye, Gutachten über die Denkschrift von Sarrus und Rameaux, *Bulletin de l'Académie royale de médecine* 3 (1838–39), S. 1094–1100; zitiert nach J. A. Harris und F. G. Benedict, *A Biometric Study of Basal Metabolism in Man* (Carnegie Institution, 1919), S. 130–131.
 - C. Bergmann, „Über die Verhältnisse der Wärmeökonomie der Thiere zu ihrer Grösse“, *Göttinger Studien* (1847); Sonderdruck Göttingen 1848, S. 8–9, 46, 56.
-- M. Rubner, „Über den Einfluss der Körpergrösse auf Stoff- und Kraftwechsel“, *Zeitschrift für Biologie* 19 (1883), S. 535–562 (Tabelle S. 549, Zitat S. 550, Fußnote zu Bergmann S. 545, „Gesetz“ S. 553).
+- M. Rubner, „Über den Einfluss der Körpergrösse auf Stoff- und Kraftwechsel“, *Zeitschrift für Biologie* 19 (1883), S. 535–562 (Hungern S. 538–539, Hund I S. 539 Anm., Tabelle S. 549, Zitat S. 550, Fußnote zu Bergmann S. 545, „Gesetz“ S. 553).
 - M. Rubner, *Kraft und Stoff im Haushalte der Natur* (Leipzig 1909), S. 77.
 - M. Kleiber, „Body size and metabolism“, *Hilgardia* 6 (1932), S. 315–353 (S. 320–321, 336, 338).
 - S. Brody, *Bioenergetics and Growth* (Reinhold, 1945), S. 370–373.

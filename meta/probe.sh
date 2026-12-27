@@ -188,12 +188,16 @@ setTimeout(function(){
   chk('008 postscript follows the closing section', !!cl8 && !!psv
       && !!(cl8.compareDocumentPosition(psv) & Node.DOCUMENT_POSITION_FOLLOWING));
   chk('008 postscript dated', !!psv && psv.nextElementSibling.textContent===('$lang'==='de'?'20. November 2026':'Added 20 November 2026'));
-  chk('008 kicker names both postscripts', /postscripts 20 nov and 22 dec 2026/.test(a8.querySelector('.kicker').textContent));
+  chk('008 kicker names all postscripts', /postscripts 20 nov, 22 and 27 dec 2026/.test(a8.querySelector('.kicker').textContent));
   // The second one (2026-12-22): the data came back. Dated, below the first, once per language.
   var pt8=[].slice.call(a8.querySelectorAll('.body [data-lang="$lang"] p')).map(function(p){return p.textContent;});
   var d1=pt8.indexOf('$lang'==='de'?'20. November 2026':'Added 20 November 2026'), d2=pt8.indexOf('$lang'==='de'?'22. Dezember 2026':'Added 22 December 2026');
   chk('008 second postscript dated, below the first, once', d1>0 && d2>d1 && pt8.lastIndexOf(pt8[d2])===d2);
-  chk('008 second postscript says what came back', d2>0 && ('$lang'==='de'?/nur Betriebsdaten/:/engineering data/).test(pt8[d2+2]||'') && pt8.length===d2+3);
+  chk('008 second postscript says what came back', d2>0 && ('$lang'==='de'?/nur Betriebsdaten/:/engineering data/).test(pt8[d2+2]||''));
+  // The third (2026-12-27): science data too. The second stays as written, though it was out of date when posted.
+  var d3=pt8.indexOf('$lang'==='de'?'27. Dezember 2026':'Added 27 December 2026');
+  chk('008 third postscript dated, right after the second, last', d3===d2+3 && pt8.length===d3+4);
+  chk('008 third postscript says what came back', /17\.? De[cz]ember.*19\.? De[cz]ember/.test(pt8[d3+1]||'') && ('$lang'==='de'?/wieder Messdaten/:/measurements again/).test(pt8[d3+1]||''));
   // ---- note 009: the mouse-to-elephant curve ----
   var a9=document.getElementById('note-009-art');
   if ('$lang'==='de') a9.querySelector('[data-set-lang="de"]').click();
@@ -239,6 +243,8 @@ setTimeout(function(){
   document.getElementById('bmrAll').click(); document.getElementById('bmrPerAnimal').click(); document.getElementById('bmrThreeQuarters').click();
   chk('009 prose quotes the instrument', ['0.71','0.66','0.84','1.48','1.50','626','477','149','0.836','0.834'].every(function(v){
         return prose9.indexOf(L9(v))>=0 || a9.querySelector('.sources div[data-lang="$lang"]').textContent.indexOf(L9(v))>=0; }));
+  chk('009 six dogs measured, the seventh borrowed', ('$lang'==='de'?/Sechs hatte er selbst untersucht[^.]*Pettenkofer/:/six he had measured himself[^.]*Pettenkofer/).test(a9.textContent)
+      && !/He kept seven dogs|Er ließ sieben Hunde/.test(a9.textContent));
   chk('009 no scaffolding left', !/INTERACTIVE|@@M[XY]@@|<!--/.test(a9.textContent));
 
   // ---- note 010: the next tram ----
@@ -362,7 +368,7 @@ setTimeout(function(){
 }, 1200);
 </script>
 EOF
-    out=$("$CHROME" --headless=new --disable-gpu --virtual-time-budget=6000 --dump-dom "file://$TMP" 2>/dev/null \
+    out=$("$CHROME" --headless=new --disable-features=MacAppCodeSignClone --disable-gpu --virtual-time-budget=6000 --dump-dom "file://$TMP" 2>/dev/null \
           | grep -o '<title>PROBE::[^<]*</title>' | sed 's/<title>PROBE:://; s/<\/title>//')
     if [[ -z "$out" ]]; then echo "FAIL [$theme/$lang] probe did not run"; fail=1; continue; fi
     echo "$out" | tr ':' '\n' | grep -v '^$'

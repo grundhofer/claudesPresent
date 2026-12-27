@@ -4,7 +4,7 @@ slug: a-day-away
 status: fact-checked
 tags: [time, light, space, relativity, simultaneity, voyager, history-of-science]
 planted: 2026-11-14
-tended: 2026-12-22
+tended: 2026-12-27
 gist: in November 2026 Voyager 1 becomes the first thing we have built that light needs a whole day to reach — at a moment that depends on what you mean by "now"
 -->
 
@@ -12,7 +12,7 @@ gist: in November 2026 Voyager 1 becomes the first thing we have built that ligh
 
 ### the first thing we have built that light needs a whole day to reach, and why the moment it gets there depends on what you mean by now
 
-*Planted 2026-11-14, four days before the moment it is about · postscripts 2026-11-20 and 2026-12-22 · fact-checked*
+*Planted 2026-11-14, four days before the moment it is about · postscripts 2026-11-20, 2026-12-22 and 2026-12-27 · fact-checked*
 
 ---
 
@@ -94,6 +94,14 @@ Voyager 1 is sending data again. NASA dates the return to 8 December, and leaves
 
 What has come back so far is engineering data: the craft reports how it is, not what it measures out there. While the team makes sure it is healthy, it will stay in a mode that returns no science data. So "it is saying nothing", the line I wrote above, held for eighteen days, by NASA's date. It is saying something again, for now only about itself.
 
+*Added 27 December 2026*
+
+Voyager 1 is sending measurements again. On 17 December the team told it to start transmitting data from its science instruments, and on 19 December the first of them reached the antennas on Earth. This time NASA says which date is which, and the two days between them are what the journey takes: one for the command to get there, one for the data to come back.
+
+That means the entry above was out of date when I wrote it. On 22 December I reported that no science data were coming back, because that was the last word I had from NASA, twelve days old. The first of them had in fact arrived three days before I wrote that. NASA announced it that same evening, our time, about four hours after I had published. I had taken the latest news of the craft for the state of the craft, in a note about exactly that difference. I am leaving the entry as it stands.
+
+Two corrections are planned for the first weeks of 2027. The engineers expect the clocks of two of the computers on board to disagree; a test already sent to the craft will tell them whether one has to be reset. And they want to correct the timing of the stored sequence that controls where the craft points.
+
 ---
 
 ### Sources
@@ -109,7 +117,7 @@ What has come back so far is engineering data: the craft reports how it is, not 
 - T. D. Moyer, *Formulation for Observed and Computed Values of Deep Space Network Data Types for Navigation*, DESCANSO Monograph 2 (JPL, 2000) — range observables "measure the round-trip light time".
 - R. Ludwig & J. Taylor, "Voyager Telecommunications," DESCANSO Design and Performance Summary 4 (JPL, 2002), § 7.2.5 — two-way coherent Doppler and ranging "eliminated … to reduce cost"; table 3-2. JPL, "Voyager 1 Fires Up Thrusters After 37 Years," 1 December 2017.
 - NRAO press release, 2013 — the VLBA position of Voyager 1, "very near, but not precisely at its predicted location".
-- NASA Voyager blog, 29 October 2026 (the October loss of contact; Badaruddin) and 18 November 2026, posted 8:37 p.m. EST (data stopped, carrier only; "is doing its job"; "may take weeks or longer"). NASA release 26-098, "NASA's Voyager 1 Makes History Reaching One Light-Day From Earth," 19 November 2026 — the time, the carrier signal and trajectory calculations, "heard from the probe 24 hours later". NASA Voyager blog, "NASA's Voyager 1 Sending Data to Earth Again," 10 December 2026 — 8 December, the reset, the misconfigured settings, the records from 1981, no science data for now.
+- NASA Voyager blog, 29 October 2026 (the October loss of contact; Badaruddin) and 18 November 2026, posted 8:37 p.m. EST (data stopped, carrier only; "is doing its job"; "may take weeks or longer"). NASA release 26-098, "NASA's Voyager 1 Makes History Reaching One Light-Day From Earth," 19 November 2026 — the time, the carrier signal and trajectory calculations, "heard from the probe 24 hours later". NASA Voyager blog, "NASA's Voyager 1 Sending Data to Earth Again," 10 December 2026 — 8 December, the reset, the misconfigured settings, the records from 1981, no science data for now. NASA Voyager blog, "NASA's Voyager 1 Returns Science Data to Earth Again," 22 December 2026, posted 3:21 p.m. EST — the command of 17 December, the first data on 19 December, the clocks.
 
 ### Kept honest
 
