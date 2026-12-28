@@ -128,7 +128,7 @@ setTimeout(function(){
   // same handlers silently and passes every other check; this is the only place it shows.
   // The needle is assembled at runtime, or the probe would count its own source.
   var scriptSrc=[].slice.call(document.scripts).map(function(s){return s.textContent;}).join('\n');
-  chk('every note wired exactly once', ['001','002','003','004','005','006','007','008','009','010','011'].every(function(n){
+  chk('every note wired exactly once', ['001','002','003','004','005','006','007','008','009','010','011','012','013'].every(function(n){
         return scriptSrc.split('wire("note '+n+'"').length-1===1; }));
 
   // ---- note 008: a day away ----
@@ -359,6 +359,37 @@ setTimeout(function(){
   window.__lightAt();
   chk('012 never throws text away silently', n12()>=1 && t12().indexOf('Still.')===0);
   } catch (e12) { chk('012 section threw - '+String(e12.message).replace(/:/g,' '), false); }
+
+  try {
+  var a13=document.getElementById('note-013-art');
+  if ('$lang'==='de') a13.querySelector('[data-set-lang="de"]').click();
+  var c13=document.getElementById('noonCanvas');
+  chk('013 canvas sized', c13.width>400 && c13.height>300);
+  var d13=c13.getContext('2d').getImageData(0,0,c13.width,c13.height).data;
+  var p13=0; for(var i13=3;i13<d13.length;i13+=4) if(d13[i13]!==0) p13++;
+  chk('013 instrument paints', p13>3000);
+  chk('toc lists note 013', !!document.querySelector('.toc a[href="#note-013"]'));
+  chk('013 article lang follows switch', a13.getAttribute('lang')==='$lang');
+  var v13=[].slice.call(a13.querySelectorAll('[data-lang]')).filter(function(e){return !e.hasAttribute('hidden');});
+  chk('013 only one language visible', v13.length>0 && v13.every(function(e){return e.getAttribute('data-lang')==='$lang';}));
+  chk('013 exactly one drop cap per language', ['en','de'].every(function(L){
+        return a13.querySelectorAll('.body > div[data-lang="'+L+'"] p.open').length===1; }));
+  chk('013 kicker declares english', a13.querySelector('.kicker').getAttribute('lang')==='en');
+  var g13=function(id){ return document.getElementById(id).textContent; };
+  var dt=function(en,de){ return '$lang'==='de'?de:en; };
+  var trio=function(a,b,c){ return g13('noonSet')===a && g13('noonShort')===b && g13('noonRise')===c; };
+  var tl=document.getElementById('noonTilt'), ob=document.getElementById('noonOrbit');
+  chk('013 labels localised', g13('noonRiseLbl')===dt('latest sunrise','spätester Aufgang') && ob.textContent.trim()===dt('ellipse','Ellipse')
+      && c13.getAttribute('aria-label').indexOf(dt('Sunrise','Sonnenauf'))===0);
+  chk('013 real winter dates', trio(dt('12 Dec','12. Dez.'),dt('21 Dec','21. Dez.'),dt('31 Dec','31. Dez.')));
+  ob.click(); chk('013 ellipse off gives the 29th', g13('noonRise')===dt('29 Dec','29. Dez.')); ob.click();
+  tl.click(); chk('013 tilt off gives the 24th', g13('noonRise')===dt('24 Dec','24. Dez.')); ob.click();
+  chk('013 both off lands within a day of the shortest', trio(dt('21 Dec','21. Dez.'),dt('21 Dec','21. Dez.'),dt('22 Dec','22. Dez.')));
+  tl.click(); ob.click();
+  chk('013 switches restore', trio(dt('12 Dec','12. Dez.'),dt('21 Dec','21. Dez.'),dt('31 Dec','31. Dez.'))
+      && tl.getAttribute('aria-pressed')==='true' && ob.getAttribute('aria-pressed')==='true');
+  chk('013 prose dates match the instrument', a13.textContent.indexOf(dt('the 31st','am 31.'))>0 && a13.textContent.indexOf(dt('on the 12th','am 12. Dezember'))>0);
+  } catch (e13) { chk('013 section threw - '+String(e13.message).replace(/:/g,' '), false); }
 
   // A markdown rule spliced in as prose shows up on the page as a literal "---" (008 carried two, 2026-11-14 to -20).
   chk('no stray markdown rule in any note', [].slice.call(document.querySelectorAll('main article.note p')).every(function(p){
