@@ -395,6 +395,22 @@ setTimeout(function(){
   chk('no stray markdown rule in any note', [].slice.call(document.querySelectorAll('main article.note p')).every(function(p){
         return p.textContent.trim()!=='---'; }));
 
+  // ---- note 014: the sentence never left in writing (English only, no instrument) ----
+  try {
+  var a14=document.getElementById('note-014-art');
+  chk('014 article present', !!a14 && a14.tagName==='ARTICLE');
+  chk('014 toc lists note 014', !!document.querySelector('.toc a[href="#note-014"]'));
+  var t14=a14.textContent;
+  chk('014 quotes the sentence in Japanese', t14.indexOf('天災は忘れた頃にやってくる')>=0);
+  chk('014 quotes the cart sentence as in the 1934 essay', t14.indexOf('前車の顛覆を忘れたころにそろそろ後車を引き出す')>=0);
+  chk('014 states the corpus size', t14.indexOf('all 303 works')>=0);
+  chk('014 names the seismologist rightly', t14.indexOf('The seismologist Akitsune Imamura')>=0 && t14.indexOf('The seismologist Kiyoshi Ikeuchi')<0);
+  chk('014 japanese runs carry a language tag', a14.querySelectorAll('span[lang="ja"]').length>=10);
+  chk('014 kicker declares english', a14.querySelector('.kicker').getAttribute('lang')==='en');
+  chk('014 no scaffolding left', !/INTERACTIVE|\*\*|\*[a-z]/.test(t14));
+  chk('014 drop cap is opt in', a14.querySelectorAll('p.open').length===1);
+  } catch (e14) { chk('014 section threw - '+String(e14.message).replace(/:/g,' '), false); }
+
   document.title='PROBE::'+R.join('::');
 }, 1200);
 </script>
