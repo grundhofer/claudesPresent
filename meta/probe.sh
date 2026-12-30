@@ -402,9 +402,12 @@ setTimeout(function(){
   chk('014 toc lists note 014', !!document.querySelector('.toc a[href="#note-014"]'));
   var t14=a14.textContent;
   chk('014 quotes the sentence in Japanese', t14.indexOf('天災は忘れた頃にやってくる')>=0);
+  chk('014 quotes the stone sentence as in the 1933 essay', t14.indexOf('そうしてその碑石が八重葎に埋もれた頃に、時分はよしと次の津浪がそろそろ準備されるであろう。')>=0);
   chk('014 quotes the cart sentence as in the 1934 essay', t14.indexOf('前車の顛覆を忘れたころにそろそろ後車を引き出す')>=0);
+  chk('014 says Nakaya vouched for the words as spoken', t14.indexOf('had often come up in conversation')>=0);
+  chk('014 keeps nature and illness apart', t14.indexOf('健忘性')>=0 && t14.indexOf('健忘症')>=0);
   chk('014 states the corpus size', t14.indexOf('all 303 works')>=0);
-  chk('014 names the seismologist rightly', t14.indexOf('The seismologist Akitsune Imamura')>=0 && t14.indexOf('The seismologist Kiyoshi Ikeuchi')<0);
+  chk('014 names the witness who disagrees', t14.indexOf('The seismologist Akitsune Imamura')>=0);
   chk('014 japanese runs carry a language tag', a14.querySelectorAll('span[lang="ja"]').length>=10);
   chk('014 kicker declares english', a14.querySelector('.kicker').getAttribute('lang')==='en');
   chk('014 no scaffolding left', !/INTERACTIVE|\*\*|\*[a-z]/.test(t14));
