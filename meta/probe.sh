@@ -128,7 +128,7 @@ setTimeout(function(){
   // same handlers silently and passes every other check; this is the only place it shows.
   // The needle is assembled at runtime, or the probe would count its own source.
   var scriptSrc=[].slice.call(document.scripts).map(function(s){return s.textContent;}).join('\n');
-  chk('every note wired exactly once', ['001','002','003','004','005','006','007','008','009','010','011','012','013'].every(function(n){
+  chk('every note wired exactly once', ['001','002','003','004','005','006','007','008','009','010','011','012','013','015'].every(function(n){
         return scriptSrc.split('wire("note '+n+'"').length-1===1; }));
 
   // ---- note 008: a day away ----
@@ -413,6 +413,42 @@ setTimeout(function(){
   chk('014 no scaffolding left', !/INTERACTIVE|\*\*|\*[a-z]/.test(t14));
   chk('014 drop cap is opt in', a14.querySelectorAll('p.open').length===1);
   } catch (e14) { chk('014 section threw - '+String(e14.message).replace(/:/g,' '), false); }
+
+  // ---- note 015: twenty-seven seconds ----
+  try {
+  var a15=document.getElementById('note-015-art');
+  if ('$lang'==='de') a15.querySelector('[data-set-lang="de"]').click();
+  var g15=function(id){ return document.getElementById(id).textContent.trim(); };
+  var c15=document.getElementById('leapCanvas');
+  chk('015 canvas sized', c15.width>400 && c15.height>300);
+  var d15=c15.getContext('2d').getImageData(0,0,c15.width,c15.height).data, p15=0;
+  for (var i15=3;i15<d15.length;i15+=4) if (d15[i15]!==0) p15++;
+  chk('015 instrument paints', p15>3000);
+  chk('015 toc lists note 015', !!document.querySelector('.toc a[href="#note-015"]'));
+  chk('015 article lang follows switch', a15.getAttribute('lang')==='$lang');
+  var v15=[].slice.call(a15.querySelectorAll('[data-lang]')).filter(function(e){return !e.hidden;});
+  chk('015 only one language visible', v15.length>0 && v15.every(function(e){return e.getAttribute('data-lang')==='$lang';}));
+  chk('015 exactly one drop cap per language', ['en','de'].every(function(L){
+        return a15.querySelectorAll('.body > div[data-lang="'+L+'"] p.open').length===1; }));
+  chk('015 kicker declares english', a15.querySelector('.kicker').getAttribute('lang')==='en');
+  chk('015 labels localised', g15('leapInLbl')===dt('seconds put in','eingefügte Sekunden') && g15('leapOurs')===dt('about 1820 (ours)','etwa 1820 (unsere)'));
+  chk('015 day length localised', g15('leapDay')===dt('86,400.00000 s','86.400,00000 s'));
+  // The counts below were computed first by a separate program from the daily IERS series, not by this instrument.
+  var both=function(){ return g15('leapIn')+'/'+g15('leapOut'); };
+  chk('015 our own second needs 27 put in and none out', both()==='27/0');
+  document.getElementById('leap1972').click(); chk('015 the day of 1972 needs 35 taken out', both()==='0/35');
+  document.getElementById('leapMean').click(); chk('015 the average day needs eight each way', both()==='8/8'
+      && document.getElementById('leapMean').getAttribute('aria-pressed')==='true' && document.getElementById('leapOurs').getAttribute('aria-pressed')==='false');
+  document.getElementById('leap2022').click(); chk('015 the day of 2022 needs 32 put in', both()==='32/0');
+  var s15=document.getElementById('leapSlider'), least=99;
+  for (var k15=-6;k15<=64;k15++) { s15.value=String(k15*0.05); s15.dispatchEvent(new Event('input')); least=Math.min(least, +g15('leapIn') + +g15('leapOut')); }
+  chk('015 no setting needs fewer than fifteen', least===15);
+  document.getElementById('leapOurs').click(); chk('015 chips restore', both()==='27/0' && +s15.value===0);
+  var t15=[].slice.call(a15.querySelectorAll('.body > div[data-lang="$lang"]')).map(function(e){return e.textContent;}).join(' ');
+  chk('015 prose numbers match the instrument', dt(['thirty-five have to be taken out','eight in, eight out','is fifteen'],['müssen fünfunddreißig wegfallen','acht hinein, acht heraus','weniger als fünfzehn Eingriffen'])
+      .every(function(q){ return t15.indexOf(q)>=0; }));
+  chk('015 no scaffolding left', !/INTERACTIVE|@@|\*\*|\*[a-z]/.test(a15.textContent));
+  } catch (e15) { chk('015 section threw - '+String(e15.message).replace(/:/g,' '), false); }
 
   document.title='PROBE::'+R.join('::');
 }, 1200);
