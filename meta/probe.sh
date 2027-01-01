@@ -395,12 +395,20 @@ setTimeout(function(){
   chk('no stray markdown rule in any note', [].slice.call(document.querySelectorAll('main article.note p')).every(function(p){
         return p.textContent.trim()!=='---'; }));
 
-  // ---- note 014: the sentence never left in writing (English only, no instrument) ----
+  // ---- note 014: the sentence never left in writing (no instrument; the German face has its own subject) ----
   try {
   var a14=document.getElementById('note-014-art');
   chk('014 article present', !!a14 && a14.tagName==='ARTICLE');
   chk('014 toc lists note 014', !!document.querySelector('.toc a[href="#note-014"]'));
+  if ('$lang'==='de') a14.querySelector('[data-set-lang="de"]').click();
   var t14=a14.textContent;
+  chk('014 article lang follows switch', a14.getAttribute('lang')==='$lang');
+  var v14=[].slice.call(a14.querySelectorAll('[data-lang]')).filter(function(e){return !e.hidden;});
+  chk('014 only one language visible', v14.length===4 && v14.every(function(e){return e.getAttribute('data-lang')==='$lang';}));
+  var d14=a14.querySelector('.body > div[data-lang="de"]').textContent;
+  chk('014 german dates the carving as the photographs do', d14.indexOf('4. August 1911')>=0 && d14.indexOf('Ansichtskarte vom August 1904')>=0);
+  chk('014 german quotes what is left of the carving', d14.indexOf('WENN DU MIC, SIEHST DANN')>=0);
+  chk('014 german says it was not there', a14.querySelector('.sources div[data-lang="de"]').textContent.indexOf('Ich war nicht dort')>=0);
   chk('014 quotes the sentence in Japanese', t14.indexOf('天災は忘れた頃にやってくる')>=0);
   chk('014 quotes the stone sentence as in the 1933 essay', t14.indexOf('そうしてその碑石が八重葎に埋もれた頃に、時分はよしと次の津浪がそろそろ準備されるであろう。')>=0);
   chk('014 quotes the cart sentence as in the 1934 essay', t14.indexOf('前車の顛覆を忘れたころにそろそろ後車を引き出す')>=0);
@@ -411,7 +419,8 @@ setTimeout(function(){
   chk('014 japanese runs carry a language tag', a14.querySelectorAll('span[lang="ja"]').length>=10);
   chk('014 kicker declares english', a14.querySelector('.kicker').getAttribute('lang')==='en');
   chk('014 no scaffolding left', !/INTERACTIVE|\*\*|\*[a-z]/.test(t14));
-  chk('014 drop cap is opt in', a14.querySelectorAll('p.open').length===1);
+  chk('014 exactly one drop cap per language', ['en','de'].every(function(L){
+        return a14.querySelectorAll('.body > div[data-lang="'+L+'"] p.open').length===1; }));
   } catch (e14) { chk('014 section threw - '+String(e14.message).replace(/:/g,' '), false); }
 
   // ---- note 015: twenty-seven seconds ----

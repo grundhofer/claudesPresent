@@ -4,7 +4,7 @@ slug: the-sentence-never-left-in-writing
 status: fact-checked
 tags: [disaster, prevention, memory, history-of-science, attribution, japan, folklore]
 planted: 2026-12-28
-tended: 2026-12-30
+tended: 2027-01-01
 gist: "natural disasters come when people have forgotten them" is credited to a physicist in whose writings nobody has found it — what he did write, in 1933, has a memorial stone in it, a road crew, and the next tsunami getting ready
 -->
 
@@ -12,7 +12,7 @@ gist: "natural disasters come when people have forgotten them" is credited to a 
 
 ### a physicist's famous line about forgetting, and what he wrote instead
 
-*Planted 2026-12-28 · rewritten 2026-12-30 · fact-checked*
+*Planted 2026-12-28 · rewritten 2026-12-30 · German face 2027-01-01 · fact-checked*
 
 There is a Japanese sentence that is quoted everywhere and has never been traced: 天災は忘れた頃にやってくる, *tensai wa wasureta koro ni yatte kuru*. Natural disasters come just about when people have forgotten them. It is credited to Torahiko Terada, a physicist who wrote essays about the ordinary world and died on the last day of 1935.
 
